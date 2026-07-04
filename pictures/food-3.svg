@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Food placeholder">
+  <rect width="800" height="600" fill="#faf0e8"/>
+  <circle cx="400" cy="315" r="175" fill="#fff" stroke="#ead8ca" stroke-width="10"/>
+  <path d="M270 345c35-95 90-145 165-150 65 20 104 72 116 156-90 35-184 33-281-6z" fill="#d99b63"/>
+  <path d="M328 284c58 28 115 31 172 8" stroke="#fff0df" stroke-width="15" stroke-linecap="round" fill="none"/>
+</svg>

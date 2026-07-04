@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Food placeholder">
+  <rect width="800" height="600" fill="#f3f7f0"/>
+  <ellipse cx="400" cy="335" rx="210" ry="120" fill="#fff" stroke="#dbe6d6" stroke-width="10"/>
+  <circle cx="325" cy="300" r="50" fill="#6f9b65"/>
+  <circle cx="415" cy="286" r="58" fill="#d66b3a"/>
+  <circle cx="490" cy="326" r="44" fill="#e6bd63"/>
+  <path d="M282 386c75 35 165 38 238 0" stroke="#171513" stroke-width="12" stroke-linecap="round" fill="none"/>
+</svg>

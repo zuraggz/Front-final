@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Gemo Bus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Gemo Bus home">
+        <img src="pictures/gemo bus png black.png" alt="Gemo Bus logo">
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="about.html">About</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero container">
+      <p class="eyebrow">ჩვენი მენიუ</p>
+      <h1>15 fresh კერძი რომელიც შეგიძლიათ ჩვენთან დააგემოვნოთ</h1>
+      
+    </section>
+
+    <section class="section-pad menu-section">
+      <div class="container menu-grid" id="menu-list" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img class="footer-logo" src="pictures/gemo bus png white.png" alt="Gemo Bus logo">
+        <p>Mobile cafe serving fresh bites, coffee, and friendly moments.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>hello@gemobus.example</p>
+        <p>+995 555 000 000</p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Gemo Bus. All rights reserved.</p>
+  </footer>
+
+  <div class="cookie-banner" data-cookie-banner>
+    <p>We use a small cookie notice preference to improve your browsing experience.</p>
+    <button class="btn btn-primary" type="button" data-cookie-accept>Accept</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
